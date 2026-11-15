@@ -1,8 +1,5 @@
 
----
-layout: default
 
----
 
 # Práctica: Despliegue de Apache en Docker sobre AWS EC2
 
