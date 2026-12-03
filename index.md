@@ -1,4 +1,3 @@
-
 # Despliegue de aplicaciones web
 
 ## Temas
@@ -12,7 +11,9 @@
 
 - [Tema 3 - Apache y VirtualHost](tema-3/)
   - [Práctica 3. VirtualHost](tema-3/Practica%203%20VirtualHost/Practica-3-VirtualHost.html)
-
   - [Práctica 4. mod_rewrite](tema-3/Practica%204%20mod_rewrite/Practica-4-mod_rewrite.html)
-  
   - [Práctica 5. Apache en Docker sobre AWS](tema-3/Practica-EC2-Apache-Docker/Practica-EC2-Apache-Docker.html)
+
+## AWS
+
+- [Práctica 6. EBS y Snapshots en AWS](tema-3/Practica-EBS-Snapshots/Practica-EBS-Snapshots.html)
