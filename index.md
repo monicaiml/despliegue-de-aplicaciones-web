@@ -16,4 +16,4 @@
 
 ## AWS
 
-- [Práctica 6. EBS y Snapshots en AWS](tema-3/Practica-EBS-Snapshots/Practica-EBS-Snapshots.html)
+- [Práctica 6. EBS y Snapshots en AWS](tema-3/Practica-EBS-Snapshots/Practica-EBS-Snapshots.md)
