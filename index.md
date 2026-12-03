@@ -15,5 +15,4 @@
   - [Práctica 5. Apache en Docker sobre AWS](tema-3/Practica-EC2-Apache-Docker/Practica-EC2-Apache-Docker.html)
 
 ## AWS
-
-- [Práctica 6. EBS y Snapshots en AWS](tema-3/Practica-EBS-Snapshots/Practica-EBS-Snapshots.md)
+- [Práctica 6. EBS y Snapshots en AWS](AWS/Practica-EBS-Snapshots/Practica-EBS-Snapshots.html)
